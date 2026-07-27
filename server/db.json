@@ -1,0 +1,15 @@
+{
+  "students": [
+    {
+      "name": "Jay Patel",
+      "rollNumber": "456123",
+      "class": "6",
+      "phone": "7990523346",
+      "email": "pateljay.7618@gmail.com",
+      "age": "21",
+      "grade": "A+",
+      "image": "https://png.pngtree.com/png-clipart/20230927/original/pngtree-man-avatar-image-for-profile-png-image_13001882.png",
+      "id": 1
+    }
+  ]
+}
